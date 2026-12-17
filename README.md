@@ -1,9 +1,9 @@
-# Roblox Skills for Claude Code — 40 AI Skills for Roblox Game Development
+# Roblox Skills for Claude Code — 41 AI Skills for Roblox Game Development
 
 > A curated pack of **Claude Code / Claude Agent skills** covering the full **Roblox game development lifecycle** — from game ideas and Luau architecture to monetization, retention, live ops, security, and Roblox Studio MCP workflows. Includes a **vertical-slice workflow** (PRD → issues → triage) that stops the AI from trying to build a whole game in one broken pass.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-40-blue.svg)](#skill-catalog)
+[![Skills](https://img.shields.io/badge/skills-41-blue.svg)](#skill-catalog)
 [![Made for Roblox](https://img.shields.io/badge/platform-Roblox-red.svg)](https://create.roblox.com/)
 [![Luau](https://img.shields.io/badge/language-Luau-000080.svg)](https://luau.org/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -92,7 +92,7 @@ After setup, just describe what you want in natural language. Claude picks the r
 
 ## Skill catalog
 
-All 40 skills, grouped by phase of the **Roblox game development lifecycle (GDLC)**. Start with `setup-roblox-skills` (see above), then the umbrella `roblox-game-development-lifecycle` router.
+All 41 skills, grouped by phase of the **Roblox game development lifecycle (GDLC)**. Start with `setup-roblox-skills` (see above), then the umbrella `roblox-game-development-lifecycle` router.
 
 ### 🚀 Orchestration & Strategy
 
@@ -152,6 +152,7 @@ All 40 skills, grouped by phase of the **Roblox game development lifecycle (GDLC
 | Skill | What it does |
 |-------|--------------|
 | [`roblox-publishing-discovery`](roblox-publishing-discovery/SKILL.md) | Icon, thumbnail, name, store copy, and CTR/first-impression optimization. |
+| [`roblox-thumbnail-lab`](roblox-thumbnail-lab/SKILL.md) | Research a niche, make Home thumbnails and icons from game assets (Blender scripts), and compare them in a phone/desktop Home preview. From [Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills) (MIT). |
 | [`roblox-growth-marketing`](roblox-growth-marketing/SKILL.md) | Launch campaigns, sponsored ads, trailers, influencer outreach, acquisition funnels. |
 | [`roblox-analytics-instrumentation`](roblox-analytics-instrumentation/SKILL.md) | Retention funnels, event logging, monetization conversion, A/B test planning, KPIs. |
 | [`roblox-liveops-roadmap`](roblox-liveops-roadmap/SKILL.md) | Update cadence, events, retention milestones, and release-ready task sequencing. |

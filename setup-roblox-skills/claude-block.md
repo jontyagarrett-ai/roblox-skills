@@ -29,7 +29,7 @@ Run roughly in this order; loop back as needed. Don't scale content until the co
 7. **QA & security** — `roblox-playtest-qa`, `roblox-mobile-playtest`, `roblox-performance-optimization`, `roblox-debugging-bugfix`, `roblox-security-economy`, `roblox-creator-store-security-audit`, `roblox-policy-compliance`
 8. **Soft launch** — `roblox-analytics-instrumentation`, `roblox-playtest-qa`, `roblox-mobile-playtest`, `roblox-release-operations`, `roblox-community-ops`
 9. **Polish & balance** — `roblox-economy-balancing`, `roblox-animation-audio-feedback`, `roblox-game-ux`, `roblox-performance-optimization`, `roblox-code-maintenance-refactor`
-10. **Publish & launch** — `roblox-publishing-discovery`, `roblox-growth-marketing`, `roblox-policy-compliance`, `roblox-release-operations`
+10. **Publish & launch** — `roblox-publishing-discovery`, `roblox-thumbnail-lab`, `roblox-growth-marketing`, `roblox-policy-compliance`, `roblox-release-operations`
 11. **Live ops** — `roblox-liveops-roadmap`, `roblox-analytics-instrumentation`, `roblox-community-ops`, `roblox-quest-progression-systems`, `roblox-monetization-optimization`
 12. **Maintenance & growth** — `roblox-debugging-bugfix`, `roblox-code-maintenance-refactor`, `roblox-admin-tools-observability`, `roblox-community-ops`, `roblox-growth-marketing`, `roblox-monetization-optimization`
 
@@ -87,6 +87,7 @@ Run roughly in this order; loop back as needed. Don't scale content until the co
 **Growth, publishing & live ops**
 
 - **roblox-publishing-discovery** — icon, thumbnail, name, store copy, CTR/first-impression. *Use when:* preparing the store page. *Triggers:* "thumbnail", "icon", "game name", "store page", "improve CTR".
+- **roblox-thumbnail-lab** — research a niche, build Home thumbnails and icons from game assets with Blender scripts, compare variants in a local Home feed preview. *Use when:* making or testing thumbnails/icons. *Triggers:* "make a thumbnail", "game icon", "thumbnail test", "compare thumbnails", "Home preview".
 - **roblox-growth-marketing** — launch campaigns, sponsored ads, trailers, influencers, acquisition funnels. *Use when:* driving traffic. *Triggers:* "marketing", "ads", "trailer", "influencers", "launch campaign".
 - **roblox-analytics-instrumentation** — retention funnels, event logging, conversion, A/B planning, KPIs. *Use when:* deciding what to measure or reviewing metrics. *Triggers:* "analytics", "funnel", "track events", "KPIs", "A/B test".
 - **roblox-liveops-roadmap** — update cadence, events, retention milestones, release-ready task sequencing. *Use when:* planning ongoing updates for a live game. *Triggers:* "live ops", "roadmap", "update schedule", "event plan".
