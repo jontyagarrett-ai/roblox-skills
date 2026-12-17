@@ -1,9 +1,9 @@
-# Roblox Skills for Claude Code — 41 AI Skills for Roblox Game Development
+# Roblox Skills for Claude Code — 106 AI Skills for Roblox Game Development
 
 > A curated pack of **Claude Code / Claude Agent skills** covering the full **Roblox game development lifecycle** — from game ideas and Luau architecture to monetization, retention, live ops, security, and Roblox Studio MCP workflows. Includes a **vertical-slice workflow** (PRD → issues → triage) that stops the AI from trying to build a whole game in one broken pass.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-41-blue.svg)](#skill-catalog)
+[![Skills](https://img.shields.io/badge/skills-106-blue.svg)](#skill-catalog)
 [![Made for Roblox](https://img.shields.io/badge/platform-Roblox-red.svg)](https://create.roblox.com/)
 [![Luau](https://img.shields.io/badge/language-Luau-000080.svg)](https://luau.org/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -92,7 +92,7 @@ After setup, just describe what you want in natural language. Claude picks the r
 
 ## Skill catalog
 
-All 41 skills, grouped by phase of the **Roblox game development lifecycle (GDLC)**. Start with `setup-roblox-skills` (see above), then the umbrella `roblox-game-development-lifecycle` router.
+All 106 skills, grouped by phase of the **Roblox game development lifecycle (GDLC)**. Start with `setup-roblox-skills` (see above), then the umbrella `roblox-game-development-lifecycle` router.
 
 ### 🚀 Orchestration & Strategy
 
@@ -184,6 +184,92 @@ All 41 skills, grouped by phase of the **Roblox game development lifecycle (GDLC
 | [`handoff`](handoff/SKILL.md) | Compacts a long session into a durable handoff doc for the next session/agent. |
 | [`zoom-out`](zoom-out/SKILL.md) | Maps an unfamiliar area and its callers before you change it. |
 | [`write-a-skill`](write-a-skill/SKILL.md) | Authors a new skill with proper structure and triggers. |
+
+### 🧱 Oddblock: Roblox Art, Pets & Content
+
+From [Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills) (MIT). Each folder keeps its LICENSE and an ATTRIBUTION.md.
+
+| Skill | What it does |
+|-------|--------------|
+| [`consistent-roblox-icons`](consistent-roblox-icons/SKILL.md) | Analyze an icon pack and create matching custom Roblox HUD, inventory, shop, or item icons. |
+| [`depth-method`](depth-method/SKILL.md) | Generate local Depth Anything V2 maps from a reference image and use visible depth, traced outlines, and colours to build and check editable Blender props or original Roblox assets. |
+| [`forma-roblox-modeling`](forma-roblox-modeling/SKILL.md) | Build a hard-surface Roblox prop, tool or vehicle from a reference or brief with Forma. Generate a numbered series of GLB models, compare side views and optionally finish the model in Blender for Studio. |
+| [`roblox-animal-batch`](roblox-animal-batch/SKILL.md) | Build batches of original stylized Roblox animals in Blender from a count and theme, species list or visual references. |
+| [`roblox-animation`](roblox-animation/SKILL.md) | Block and refine Roblox animation clips for characters, props and first-person viewmodels. |
+| [`roblox-blocky-rig`](roblox-blocky-rig/SKILL.md) | Build articulated Roblox creatures or props from Parts. Set Motor6D pivots, diagnose gaps and stretching, and check a rig on a temporary copy in Roblox Studio. |
+| [`roblox-cinematic-director`](roblox-cinematic-director/SKILL.md) | Write, direct, storyboard, animate, edit or critique Roblox and Blender cinematics. |
+| [`roblox-one-prompt-pets`](roblox-one-prompt-pets/SKILL.md) | Designs and builds original stylized Roblox companion models in Blender from one brief. |
+| [`roblox-pet-vfx`](roblox-pet-vfx/SKILL.md) | Design, build, or repair anime-style Roblox pet and creature VFX that grow out of moving anatomy. |
+| [`roblox-preproduction`](roblox-preproduction/SKILL.md) | Turn Roblox gameplay references into a game concept, launch catalog, visual plan or storyboard for an upgrade loop. |
+| [`roblox-stud-icons`](roblox-stud-icons/SKILL.md) | Draws original, editable Roblox cartoon UI icons and packs in SVG, with and without studs. |
+| [`roblox-stud-ui`](roblox-stud-ui/SKILL.md) | Design chunky stud-pattern Roblox menus, shops and HUDs in Figma or a layered editor. |
+| [`roblox-studded-textures`](roblox-studded-textures/SKILL.md) | Add raised square stud textures to existing 3D pets, props, vehicles or scenery in Blender for Roblox. |
+| [`roblox-studio-tools`](roblox-studio-tools/SKILL.md) | Audit a Roblox Studio interface, spot layout collisions, and compare reference images with playtest screenshots. Includes GUI checks, a cross-platform image comparison and optional macOS window capture. |
+| [`roblox-thumbnail-gfx`](roblox-thumbnail-gfx/SKILL.md) | Stage Roblox GFX shots from game assets in Blender. |
+| [`roblox-vfx-flipbook`](roblox-vfx-flipbook/SKILL.md) | Draws and previews layered Roblox VFX with the White Layer Method in PhotoCraft. |
+| [`roblox-voxel-boss`](roblox-voxel-boss/SKILL.md) | Design original voxel creatures and bosses for Roblox. |
+| [`roblox-weapon-from-reference`](roblox-weapon-from-reference/SKILL.md) | Build and refine Roblox game weapons (and other 3D props) from reference images or a written idea, 1-to-1 with the reference, from a concept mockup and a measured reference-match loop (pixel tracing, overlay compares with IoU, smooth shading) through moving parts, export, Studio import, and firing or reload validation. |
+
+### 🟠 Oddblock: Blender
+
+From [Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills), adapted from [arjun988/blender-skills](https://github.com/arjun988/blender-skills) (both MIT). Start with `blender-workflow-router` for multi-step jobs.
+
+| Skill | What it does |
+|-------|--------------|
+| [`blender-animation`](blender-animation/SKILL.md) | Animate Blender characters, cameras, props, and mechanisms using keyframes, constraints, Graph Editor, NLA, and game-ready clip workflows after rigging when required. |
+| [`blender-architectural-visualization`](blender-architectural-visualization/SKILL.md) | Create Blender architectural visualizations for interiors and exteriors with real-world scale, PBR materials, lighting, camera composition, and still or animation delivery. |
+| [`blender-asset-optimization`](blender-asset-optimization/SKILL.md) | Optimize Blender production assets for polygon count, topology, UV efficiency, material count, naming, collections, and runtime performance before export. |
+| [`blender-asset-qa`](blender-asset-qa/SKILL.md) | Perform the final Blender asset quality gate using viewport or render inspection, naming and topology audits, validation checklists, and a ship or no-ship verdict. |
+| [`blender-camera-cinematography`](blender-camera-cinematography/SKILL.md) | Design Blender shots with lens choice, framing, composition, depth of field, camera movement, and cinematic visual language beyond basic render setup. |
+| [`blender-character-art-direction`](blender-character-art-direction/SKILL.md) | Define Blender character archetypes, body types, roles, fantasy races, horror forms, and sci-fi character language before or during character and creature modeling. |
+| [`blender-character-modeling`](blender-character-modeling/SKILL.md) | Model human and humanoid characters in Blender, including anatomy, faces, clothing, stylization, topology planning, and animation-ready meshes. |
+| [`blender-cloth-simulation`](blender-cloth-simulation/SKILL.md) | Block, simulate, pin, collide, bake, and cache garments, capes, fabric, and cloth-driven props in Blender. |
+| [`blender-collision-meshes`](blender-collision-meshes/SKILL.md) | Build game collision meshes in Blender, including convex hulls, capsules, simplified proxies, and Unity or Unreal naming such as UCX and UHX. |
+| [`blender-compositing`](blender-compositing/SKILL.md) | Build Blender compositor workflows for render passes, beauty stacks, grading, glare, cleanup, and final delivery outputs after rendering. |
+| [`blender-creature-modeling`](blender-creature-modeling/SKILL.md) | Model fantasy creatures, aliens, monsters, and animals in Blender with believable anatomy, movement-aware forms, and animation-ready structure. |
+| [`blender-environment-modeling`](blender-environment-modeling/SKILL.md) | Build Blender environments, modular kits, buildings, terrain, architecture, and level geometry with game-ready spatial composition and reuse. |
+| [`blender-export`](blender-export/SKILL.md) | Export Blender assets to FBX, GLTF/GLB, OBJ, USD, Alembic, Unity, Unreal Engine, or Godot with correct scale, axes, pivots, materials, animation, LODs, and collision. |
+| [`blender-game-genre-direction`](blender-game-genre-direction/SKILL.md) | Adapt Blender environments and assets to gameplay readability for action, card or party, metroidvania, roguelike, narrative, open-world, puzzle-platformer, racing, sports, RPG, shooter, soulslike, stealth, strategy, simulation, or survival games. |
+| [`blender-general-modeling`](blender-general-modeling/SKILL.md) | Create and edit general Blender geometry with Edit Mode, modifiers, blockouts, cleanup, and non-destructive scene organization. |
+| [`blender-hair-grooming`](blender-hair-grooming/SKILL.md) | Create Blender hair and fur with curves, particle systems, Geometry Nodes, or real-time hair cards for characters and creatures. |
+| [`blender-hard-surface-modeling`](blender-hard-surface-modeling/SKILL.md) | Model mechanical, manufactured, sci-fi, military, weapon, and industrial assets in Blender using boolean, bevel, panel, greeble, and precision hard-surface workflows. |
+| [`blender-horror-direction`](blender-horror-direction/SKILL.md) | Direct horror aesthetics in Blender, including psychological, PSX, analog or found-footage, body, cosmic, folk, liminal, weirdcore, indie, mascot, and puppet horror. |
+| [`blender-lighting`](blender-lighting/SKILL.md) | Light Blender scenes for games and cinematics using HDRIs, key-fill-rim rigs, volumetrics, practicals, horror lighting, and mood-driven illumination. |
+| [`blender-lod-generation`](blender-lod-generation/SKILL.md) | Generate, name, budget, and validate game-ready Blender levels of detail. |
+| [`blender-look-development`](blender-look-development/SKILL.md) | Iterate on a Blender asset's final visual read by coordinating materials, lighting, camera, and screenshot comparison. |
+| [`blender-material-authoring`](blender-material-authoring/SKILL.md) | Author Blender PBR and stylized materials, procedural shaders, reusable surface recipes, and production shading for modeled assets and scenes. |
+| [`blender-mood-direction`](blender-mood-direction/SKILL.md) | Establish mood and emotional presentation for Blender scenes using cozy, dark and gritty, brutalist, surreal dreamlike, neon retrofuturist, or noir direction. |
+| [`blender-physics-simulation`](blender-physics-simulation/SKILL.md) | Build and bake Blender rigid-body, soft-body, constraint, debris, and destruction simulations. Do not use for cloth-specific work. |
+| [`blender-procedural-modeling`](blender-procedural-modeling/SKILL.md) | Create reusable procedural Blender assets and scatter systems with Geometry Nodes or modifier-driven generation. |
+| [`blender-prop-modeling`](blender-prop-modeling/SKILL.md) | Model grounded everyday and hero props in Blender, including furniture, tools, household objects, kitbash parts, and readable game props. |
+| [`blender-rendering`](blender-rendering/SKILL.md) | Configure and produce Blender renders with Cycles or Eevee, including sampling, denoising, passes, color management, output settings, and render optimization. |
+| [`blender-retopology`](blender-retopology/SKILL.md) | Retopologize Blender meshes into efficient quad-dominant, deformation-ready, game-ready topology after sculpting or high-poly modeling. |
+| [`blender-rigging`](blender-rigging/SKILL.md) | Rig Blender characters, creatures, props, and machines with armatures, IK/FK, constraints, weight painting, drivers, and deformation controls before animation. |
+| [`blender-scene-assembly`](blender-scene-assembly/SKILL.md) | Assemble large Blender scenes using collections, linking, overrides, modular sets, streaming-friendly organization, and reusable level structure. |
+| [`blender-sculpting`](blender-sculpting/SKILL.md) | Sculpt organic or hard-surface detail in Blender with Dyntopo, multiresolution, brushes, alphas, wrinkles, and damage before retopology or baking. |
+| [`blender-set-dressing`](blender-set-dressing/SKILL.md) | Place Blender props and environmental details for storytelling, composition, density, navigation clarity, and readable narrative clusters. |
+| [`blender-style-direction`](blender-style-direction/SKILL.md) | Apply a specific visual style to Blender assets or scenes, including anime, cartoon, chibi, comic, hand-painted, HD-2D, isometric, low-poly, manga, painterly, pixel art, realistic, retro, stylized, vector, console-era, or voxel looks. |
+| [`blender-texture-baking`](blender-texture-baking/SKILL.md) | Bake and prepare Blender texture atlases, normal, AO, curvature, roughness, packed maps, decals, and engine-ready texture outputs. |
+| [`blender-uv-unwrapping`](blender-uv-unwrapping/SKILL.md) | Create production UVs in Blender, including seam placement, packing, texel density, UDIMs, lightmap UVs, and modular layouts before texturing or export. |
+| [`blender-vegetation-modeling`](blender-vegetation-modeling/SKILL.md) | Create game-ready Blender vegetation including trees, plants, grass cards, canopy LODs, leaf atlases, and wind-ready foliage. |
+| [`blender-vehicle-modeling`](blender-vehicle-modeling/SKILL.md) | Model cars, trucks, aircraft, ships, boats, mechs, and transit assets in Blender with accurate proportions, panel flow, object splits, and game LOD planning. |
+| [`blender-visual-effects`](blender-visual-effects/SKILL.md) | Create Blender visual effects including smoke, fire, particles, trails, volumes, procedural FX, and game or cinematic effect setups. |
+| [`blender-workflow-router`](blender-workflow-router/SKILL.md) | Route any Blender asset, scene, animation, rendering, or export request to the smallest useful set of Blender skills. |
+| [`blender-world-direction`](blender-world-direction/SKILL.md) | Define Blender world and setting language for fantasy, science fiction, punk, historical, apocalyptic, dystopian, and biome-driven environments. |
+
+### 🛠️ Oddblock: Video, Writing & Other Tools
+
+From [Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills) (MIT).
+
+| Skill | What it does |
+|-------|--------------|
+| [`chat-voice`](chat-voice/SKILL.md) | Draft or shorten a casual Discord, Slack or group chat message. |
+| [`de-slop`](de-slop/SKILL.md) | Rewrite, edit, or generate prose and interface copy that is direct, specific, concise, and free of common AI-writing habits. |
+| [`edit-video`](edit-video/SKILL.md) | Turn a supplied recording into a finished edit or vertical clip. |
+| [`industrial-equipment-from-reference`](industrial-equipment-from-reference/SKILL.md) | Build or refine industrial equipment from manufacturer photos and specifications into web-ready animated GLB assets, with source provenance, rigid-mechanism checks, and final runtime verification. |
+| [`natural-browser-navigation`](natural-browser-navigation/SKILL.md) | Navigate and verify a website using visible browser controls. |
+| [`video-analyze`](video-analyze/SKILL.md) | Read text from a local video, screen recording or blurry document photo on macOS. |
+| [`yt`](yt/SKILL.md) | Find an answer in an accessible online video using captions, timed transcripts and selected frames. |
 
 ## How the skills fit together
 
